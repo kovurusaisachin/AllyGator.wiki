@@ -3,7 +3,7 @@ Welcome to the AllyGator wiki.
 # Table of Contents
 1. Home
 2. [Database](https://github.com/kovurusaisachin/AllyGator/wiki/Database-Schema)
-3. Build and deployment
+3. [Build and deployment](https://github.com/kovurusaisachin/AllyGator/wiki/Buil-and-Deployment)
 4. Frontend documentation
 5. Backend documentation
 
