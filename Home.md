@@ -1,1 +1,17 @@
-Welcome to the AllyGator wiki!
+Welcome to the AllyGator wiki.
+
+# Table of Contents
+1. Home
+2. Database
+3. Build and deployment
+4. Frontend documentation
+5. Backend documentation
+
+# Introduction
+Allygators is a comprehensive yet useful idea of connecting the future gators with experienced gators hence the name "ALLY GATORS" This application encompasses multi-functional features just to achieve the sole purpose of this idea i.e. "Get Help & Provide Help" for students.
+
+# Features
+* Connect and network with fellow students.
+* Check out course information and meet with other people who have taken the same course.
+* Check out reviews for professors and learn about a professor’s teaching style.
+* Ask questions and add comments.
