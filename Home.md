@@ -17,3 +17,4 @@ Allygators is a comprehensive yet useful idea of connecting the future gators wi
 * Ask questions and add comments.
 
 # Screenshots
+![Login page](file:///Users/maitreyis/Desktop/Screenshot%202022-02-04%20at%206.14.22%20PM.png)
