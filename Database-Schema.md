@@ -1,0 +1,21 @@
+
+### Table of Contents
+1. Database Structure
+2. Connection to DB
+
+***
+## Database Structure
+Tables | Attributes 
+--- | --- 
+Users | studentID, firstname, lastname, department, email, password, gender, course, url, nationality, profile, specialization
+Faculty| facultyname, facultyID, departmentID, courseID, info
+Departments| departmentname, departmentID
+CourseTaken| coursetakenID, userID, review, courseID
+Course| coursename, facultyID, departmentID, courseID
+Chat| userID, connectedID
+Comments| userID, CommentsID, PostID, description
+Posts| userID, PostID, description
+
+## UML Representation of AllyGators.
+[UML Allygators](https://drive.google.com/drive/folders/18XpEQlmpUQE4GlsJn3um5L8cITE5juTR?usp=sharing)
+
