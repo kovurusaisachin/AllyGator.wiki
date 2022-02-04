@@ -15,3 +15,5 @@ Allygators is a comprehensive yet useful idea of connecting the future gators wi
 * Check out course information and meet with other people who have taken the same course.
 * Check out reviews for professors and learn about a professor’s teaching style.
 * Ask questions and add comments.
+
+# Screenshots
