@@ -17,5 +17,5 @@ Comments| userID, CommentsID, PostID, description
 Posts| userID, PostID, description
 
 ## UML Representation of AllyGators.
-https://github.com/kovurusaisachin/AllyGator/blob/main/Frontend/allygator_frontend/UML%20Diagram%20db.png
+UML![UML Allygators](https://github.com/kovurusaisachin/AllyGator/blob/main/Frontend/allygator_frontend/UML%20Diagram%20db.png)
 
