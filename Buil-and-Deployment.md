@@ -3,10 +3,10 @@ This is a Next.js project bootstrapped with create-next-app.
 # Getting Started
 First, run the development server:
 
-npm run dev
-# or
-yarn dev
-Open http://localhost:3000 with your browser to see the result.
+_npm run dev_
+_or_
+_yarn dev_
+_Open http://localhost:3000 with your browser to see the result._
 
 You can start editing the page by modifying pages/index.js. The page auto-updates as you edit the file.
 
