@@ -1,5 +1,5 @@
 ## Registration Page
-### 1. **Register a new user**
+### **Register a new user**
 
 The Registration page allows a user to register to check-in and use the portal for their queries regarding courses and careers.
 Required fields for registration are:
