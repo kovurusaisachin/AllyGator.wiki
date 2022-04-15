@@ -26,3 +26,13 @@ Users can log into the portal using their credentials i.e Username and Password 
 
 ![Login](gif link)
 
+
+***
+
+## Dashboard Page
+### **Overview of the Page**
+The Dashboard Page is like an Overview Page of the User's Account.
+At the very start, we see 4 cards namely: Connections, Post, Activities & Course List.
+As we scroll down further...
+We see Connection's List, Course List & Faculty List.
+Connection List:
