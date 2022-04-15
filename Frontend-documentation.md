@@ -16,3 +16,13 @@ Required fields for registration are:
 
 
 ![Registration](gif link)
+
+***
+
+## Login Page
+### **Login**
+
+Users can log into the portal using their credentials i.e Username and Password that were set during registration. Users are redirected to Home Page after Login. Login creates a session for a particular User. If the user fails to input correct details he/she will be prompted with an alert message. When the user successfully logs in to the system he/she can see the Dashboard Page of Allygators.
+
+![Login](gif link)
+
