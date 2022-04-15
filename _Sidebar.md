@@ -1,3 +1,3 @@
-* Backend documentation
-   * API documentation
-   * Code coverage
+* **Backend documentation**
+   * [API documentation](https://github.com/kovurusaisachin/AllyGator/wiki/API-documentation)
+   * [Code coverage](https://github.com/kovurusaisachin/AllyGator/wiki/Code-coverage)
