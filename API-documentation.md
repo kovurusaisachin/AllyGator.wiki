@@ -2334,3 +2334,221 @@ URL: localhost:8080/api/v1/chat
 
 <br>
 
+## Posts
+
+
+
+### 1. ADD POSTS
+
+
+
+***Endpoint:***
+
+```bash
+Method: POST
+Type: RAW
+URL: localhost:8080/api/v1/addPost
+```
+
+
+
+***Body:***
+
+```js        
+{
+    "idUser": 3,
+    "description": "UX-Desigining",
+    "title": "Who is teachin UX-Desigining course for Fall-2022?",
+    "category": "doubt"
+}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: ADD POSTS
+
+
+
+***Body:***
+
+```js        
+{
+    "idUser": 1,
+    "description": "Summer 2022 courses availability in in Computer Science?",
+    "title": "Are there any courses that are being offered by Computer Science for Summer semester?",
+    "category": "doubt"
+}
+```
+
+
+
+#### I. Example Response: ADD POSTS
+```js
+{
+    "message": "Success"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+### 2. GET POSTS
+
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: RAW
+URL: localhost:8080/api/v1/post/
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: GET POSTS
+
+
+
+#### I. Example Response: GET POSTS
+```js
+{
+    "data": [
+        {
+            "idPost": 1,
+            "idUser": 1,
+            "description": "Are there any courses that are being offered by Computer Science for Summer semester?",
+            "title": "Summer 2022 courses availability in in Computer Science?",
+            "category": "doubt",
+            "timestamp": "2022-04-15T23:56:44Z",
+            "firstname": "Sai Sachin",
+            "lastname": "Kovuru"
+        },
+        {
+            "idPost": 2,
+            "idUser": 1,
+            "description": "What are the core courses available for FALL 2022?",
+            "title": "Fall 2022 courses availability in in Computer Science?",
+            "category": "doubt",
+            "timestamp": "2022-04-15T23:57:24Z",
+            "firstname": "Sai Sachin",
+            "lastname": "Kovuru"
+        },
+        {
+            "idPost": 3,
+            "idUser": 1,
+            "description": "Is Alin Dobra teaching DSOP course for FALL 2022?",
+            "title": "Fall 2022 DSOP?",
+            "category": "doubt",
+            "timestamp": "2022-04-15T23:57:57Z",
+            "firstname": "Sai Sachin",
+            "lastname": "Kovuru"
+        },
+        {
+            "idPost": 4,
+            "idUser": 2,
+            "description": "Is Alin Dobra teaching AOA course for FALL 2022?",
+            "title": "Fall 2022 DSOP?",
+            "category": "doubt",
+            "timestamp": "2022-04-15T23:58:09Z",
+            "firstname": "Prashant",
+            "lastname": "Kapri"
+        },
+        {
+            "idPost": 5,
+            "idUser": 3,
+            "description": "Who is teachin UX-Desigining course for Fall-2022?",
+            "title": "UX-Desigining",
+            "category": "doubt",
+            "timestamp": "2022-04-15T23:58:22Z",
+            "firstname": "Maitreyi",
+            "lastname": "Srinivasan"
+        }
+    ]
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+### 3. GET POSTS BY USER ID
+
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: localhost:8080/api/v1/post/1
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: GET POSTS BY USER ID
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: GET POSTS BY USER ID
+```js
+{
+    "data": [
+        {
+            "idPost": 1,
+            "idUser": 1,
+            "description": "Are there any courses that are being offered by Computer Science for Summer semester?",
+            "title": "Summer 2022 courses availability in in Computer Science?",
+            "category": "doubt",
+            "timestamp": "2022-04-15T23:56:44Z",
+            "firstname": "Sai Sachin",
+            "lastname": "Kovuru"
+        },
+        {
+            "idPost": 2,
+            "idUser": 1,
+            "description": "What are the core courses available for FALL 2022?",
+            "title": "Fall 2022 courses availability in in Computer Science?",
+            "category": "doubt",
+            "timestamp": "2022-04-15T23:57:24Z",
+            "firstname": "Sai Sachin",
+            "lastname": "Kovuru"
+        },
+        {
+            "idPost": 3,
+            "idUser": 1,
+            "description": "Is Alin Dobra teaching DSOP course for FALL 2022?",
+            "title": "Fall 2022 DSOP?",
+            "category": "doubt",
+            "timestamp": "2022-04-15T23:57:57Z",
+            "firstname": "Sai Sachin",
+            "lastname": "Kovuru"
+        }
+    ]
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
