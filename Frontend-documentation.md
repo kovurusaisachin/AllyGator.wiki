@@ -48,6 +48,30 @@ We see Connection's List, Course List & Faculty List.
 2. Search Feature enables faster data retrieval for any professor.
 ![Faculty List](gif link)
 
+***
+# Forum Page
+Just Like Quora, we have tried designing a section where any gator irrespective of their study status can post about their queries publicly and get answers from other peers.
+The Top Section of the forum page has filter buttons that help filter the post based on:
+1. New Post
+2. Top Post &
+3. Trending/Hot Post
+
+The steps to be followed to post your query on the Allygator Forum page are as follows:
+1. Click on the "New" Button
+2. Select a Category for your Question
+3. Put up an eye-catching title to your question
+4. Post the content/question which you would like to ask in detail.
+5. Click on "Add Post" to make it public.
+
+To access any query faster we have also provided the search filter option to users.
+
+In the rightmost corner of the forum page we have a Must Read section which shows the queries/questions/doubts that is commonly asked or most famous amongst all the users.
+
+
+
+
+
+
 
 
 
