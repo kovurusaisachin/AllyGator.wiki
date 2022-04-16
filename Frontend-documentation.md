@@ -136,6 +136,14 @@ Profile Page asks a user to check and update information such as:
 9. Gender
 
 
+***
+
+## LogOut
+Once the user has completed his/her intended task at the Allygator 🐊  portal. He/She can log out of the application by clicking on the Logout option given at the bottom Left Side.
+
+After clicking on the logout button user will get a successful logout prompt and shall land again on the Login Page.
+
+
 
 
 
