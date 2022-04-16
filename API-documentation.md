@@ -2204,5 +2204,133 @@ URL: localhost:8080/api/v1/faculty/26
 
 <br>
 
+## Chat
 
+
+
+### 1. ADD CHAT
+
+
+
+***Endpoint:***
+
+```bash
+Method: POST
+Type: RAW
+URL: localhost:8080/api/v1/addChat
+```
+
+
+
+***Body:***
+
+```js        
+{
+    "idConnected" : 2,
+    "idUser" : 1
+}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Valid User-ID
+
+
+
+***Body:***
+
+```js        
+{
+    "idConnected": 6,
+    "idUser": 1
+
+}
+```
+
+
+
+#### I. Example Response: Valid User-ID
+```js
+{
+    "Message": "Data added successfully"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+### 2. GET CHATS
+
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: localhost:8080/api/v1/chat
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: GET CHATS
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: GET CHATS
+```js
+{
+    "data": [
+        {
+            "idConnected": 2,
+            "idUser": 1,
+            "firstname": "Prashant",
+            "lastname": "Kapri"
+        },
+        {
+            "idConnected": 3,
+            "idUser": 1,
+            "firstname": "Maitreyi",
+            "lastname": "Srinivasan"
+        },
+        {
+            "idConnected": 4,
+            "idUser": 1,
+            "firstname": "Noopur",
+            "lastname": "Thanvi"
+        },
+        {
+            "idConnected": 5,
+            "idUser": 1,
+            "firstname": "Anirudh",
+            "lastname": "Srinivasan"
+        },
+        {
+            "idConnected": 6,
+            "idUser": 1,
+            "firstname": "Dhrupad",
+            "lastname": "Thanvi"
+        }
+    ]
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
 
