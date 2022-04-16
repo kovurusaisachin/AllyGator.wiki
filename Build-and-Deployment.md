@@ -8,7 +8,6 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 3. run: npm install
 4. run: npm chat
 ```
-<br />
 
 <b>Note:</b> To run frontend follow the below steps:<br/>
 ```
@@ -16,7 +15,6 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 2. change directory to allygator_frontend
 3. run: npm next dev
 ```
-<br />
 
 
 # Backend build and deployment
