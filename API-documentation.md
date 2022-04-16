@@ -990,3 +990,410 @@ URL: localhost:8080/api/v1/login
 ***Status Code:*** 401
 
 <br>
+
+
+
+## Department-API
+
+Department CRUD API's
+
+
+
+### 1. GET DEPARTMENT LIST
+
+
+This API fetches the list of all departments from the database
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: RAW
+URL: localhost:8080/api/v1/department
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: GET DEPARTMENT LIST
+
+
+
+#### I. Example Response: GET DEPARTMENT LIST
+```js
+{
+    "data": [
+        {
+            "idDepartment": 111,
+            "deptName": "CSE"
+        },
+        {
+            "idDepartment": 112,
+            "deptName": "Industrial and Systems Engineering"
+        },
+        {
+            "idDepartment": 113,
+            "deptName": "Electrical Engineering"
+        },
+        {
+            "idDepartment": 114,
+            "deptName": "Info Systems and Operation Management"
+        },
+        {
+            "idDepartment": 115,
+            "deptName": "Mechanical/Aerospace Engineering"
+        }
+    ]
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+### 2. GET DEPARTMENT BY ID
+
+
+This API fetches a particular department's information based on the id provided in the API
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: localhost:8080/api/v1/department/111
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Valid-Department-ID
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: Valid-Department-ID
+```js
+{
+    "data": {
+        "idDepartment": 111,
+        "deptName": "CSE"
+    }
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Invalid-Department-ID
+
+
+
+***Body: None***
+
+
+
+#### II. Example Response: Invalid-Department-ID
+```js
+{
+    "error": "Could not find this Department ID in our records"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 3. ADD DEPARTMENT
+
+
+This API is used to Add Department's information into the database.
+
+
+***Endpoint:***
+
+```bash
+Method: POST
+Type: RAW
+URL: localhost:8080/api/v1/addDept
+```
+
+
+
+***Body:***
+
+```js        
+{
+        "idDepartment": 117,
+        "deptName": "Arts"
+}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Unique-Department-ID
+
+
+
+***Body:***
+
+```js        
+{
+        "idDepartment": 117,
+        "deptName": "Arts"
+}
+```
+
+
+
+#### I. Example Response: Unique-Department-ID
+```js
+{
+    "message": "Success"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Existing-Department-ID
+
+
+
+***Body:***
+
+```js        
+{
+        "idDepartment": 111,
+        "deptName": "CSE"
+}
+```
+
+
+
+#### II. Example Response: Existing-Department-ID
+```js
+{
+    "error": "Department already exists with the same department ID"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+#### III. Example Request: EMPTY-DATA
+
+
+
+#### III. Example Response: EMPTY-DATA
+```js
+{
+    "error": "EOF"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 4. Update Department
+
+
+This API is used to Update department's information into the database.
+
+
+***Endpoint:***
+
+```bash
+Method: PUT
+Type: RAW
+URL: localhost:8080/api/v1/department/117
+```
+
+
+
+***Body:***
+
+```js        
+{
+    "idDepartment": 117,
+    "deptName": "music"
+}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Valid-Department-ID
+
+
+
+***Body:***
+
+```js        
+{
+    "idDepartment": 117,
+    "deptName": "music"
+}
+```
+
+
+
+#### I. Example Response: Valid-Department-ID
+```js
+{
+    "message": "Success"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Invalid-Department-ID
+
+
+
+***Body:***
+
+```js        
+{
+    "idDepartment": 117,
+    "deptName": "music"
+}
+```
+
+
+
+#### II. Example Response: Invalid-Department-ID
+```js
+{
+    "error": "Could not find this Department ID in our records to Update"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+#### III. Example Request: Empty-Data
+
+
+
+#### III. Example Response: Empty-Data
+```js
+{
+    "error": "EOF"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 5. DELETE Department
+
+
+This API is used to delete Department's Information from the database.
+
+
+***Endpoint:***
+
+```bash
+Method: DELETE
+Type: 
+URL: localhost:8080/api/v1/department/117
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Valid-Department-ID
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: Valid-Department-ID
+```js
+{
+    "message": "Success"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Invalid-Department-ID
+
+
+
+***Body: None***
+
+
+
+#### II. Example Response: Invalid-Department-ID
+```js
+{
+    "error": "Could not find this Department ID in our records to Delete"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
