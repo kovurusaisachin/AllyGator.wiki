@@ -1,0 +1,992 @@
+# Allygator-API collection
+
+These are the collection of APIs that are available
+
+<!--- If we have only one group/collection, then no need for the "ungrouped" heading -->
+
+
+
+## Endpoints
+
+* [User-API](#user-api)
+    1. [GET USERS LIST](#1-get-users-list)
+        * [GET USERS LIST](#i-example-request-get-users-list)
+    1. [GET USERS WITH DEPT NAME](#2-get-users-with-dept-name)
+        * [GET USERS WITH DEPT NAME](#i-example-request-get-users-with-dept-name)
+    1. [GET USERS BY EMAIL](#3-get-users-by-email)
+        * [Valid Email](#i-example-request-valid-email)
+        * [Invalid Email](#ii-example-request-invalid-email)
+    1. [GET USER BY ID](#4-get-user-by-id)
+        * [Valid-Student-ID](#i-example-request-valid-student-id)
+        * [Invalid-Student-ID](#ii-example-request-invalid-student-id)
+    1. [REGISTER (ADD USERS)](#5-register-add-users)
+        * [Unique-Mail-ID](#i-example-request-unique-mail-id)
+        * [EMPTY-DATA](#ii-example-request-empty-data)
+        * [Existing-Email](#iii-example-request-existing-email)
+    1. [Update User](#6-update-user)
+        * [Unique-Mail-ID](#i-example-request-unique-mail-id-1)
+        * [Existing-Email](#ii-example-request-existing-email)
+        * [Invalid-Student-ID](#iii-example-request-invalid-student-id)
+        * [Empty-Data](#iv-example-request-empty-data)
+    1. [Delete user](#7-delete-user)
+        * [Valid-Student-ID](#i-example-request-valid-student-id-1)
+        * [Invalid-Student-ID](#ii-example-request-invalid-student-id-1)
+    1. [Login](#8-login)
+        * [Valid-Credentials](#i-example-request-valid-credentials)
+        * [Invalid-Credentials](#ii-example-request-invalid-credentials)
+* [Department-API](#department-api)
+    1. [GET DEPARTMENT LIST](#1-get-department-list)
+        * [GET DEPARTMENT LIST](#i-example-request-get-department-list)
+    1. [GET DEPARTMENT BY ID](#2-get-department-by-id)
+        * [Valid-Department-ID](#i-example-request-valid-department-id)
+        * [Invalid-Department-ID](#ii-example-request-invalid-department-id)
+    1. [ADD DEPARTMENT](#3-add-department)
+        * [Unique-Department-ID](#i-example-request-unique-department-id)
+        * [Existing-Department-ID](#ii-example-request-existing-department-id)
+        * [EMPTY-DATA](#iii-example-request-empty-data)
+    1. [Update Department](#4-update-department)
+        * [Valid-Department-ID](#i-example-request-valid-department-id-1)
+        * [Invalid-Department-ID](#ii-example-request-invalid-department-id-1)
+        * [Empty-Data](#iii-example-request-empty-data-1)
+    1. [DELETE Department](#5-delete-department)
+        * [Valid-Department-ID](#i-example-request-valid-department-id-2)
+        * [Invalid-Department-ID](#ii-example-request-invalid-department-id-2)
+* [Course-API](#course-api)
+    1. [GET COURSE LIST](#1-get-course-list)
+        * [GET COURSE LIST](#i-example-request-get-course-list)
+    1. [GET COURSE BY ID](#2-get-course-by-id)
+        * [Valid-Course-ID](#i-example-request-valid-course-id)
+        * [Invalid-Course-ID](#ii-example-request-invalid-course-id)
+    1. [ADD Course](#3-add-course)
+        * [Unique-Course-ID](#i-example-request-unique-course-id)
+        * [Existing-Course-ID](#ii-example-request-existing-course-id)
+        * [EMPTY-DATA](#iii-example-request-empty-data-2)
+    1. [UPDATE COURSE](#4-update-course)
+        * [Valid-Course-ID](#i-example-request-valid-course-id-1)
+        * [Invalid-Course-ID](#ii-example-request-invalid-course-id-1)
+        * [EMPTY-DATA](#iii-example-request-empty-data-3)
+* [Faculty-API](#faculty-api)
+    1. [GET FACULTY LIST](#1-get-faculty-list)
+        * [GET FACULTY LIST](#i-example-request-get-faculty-list)
+    1. [GET FACULTY BY ID](#2-get-faculty-by-id)
+        * [GET FACULTY BY ID](#i-example-request-get-faculty-by-id)
+        * [Invalid-Faculty-ID](#ii-example-request-invalid-faculty-id)
+    1. [ADD FACULTY](#3-add-faculty)
+        * [Unique-Faculty-ID](#i-example-request-unique-faculty-id)
+        * [Existing-Faculty-ID](#ii-example-request-existing-faculty-id)
+        * [Empty-Data-ID](#iii-example-request-empty-data-id)
+    1. [UPDATE FACULTY](#4-update-faculty)
+        * [Valid-Faculty-ID](#i-example-request-valid-faculty-id)
+        * [Invalid-Faculty-ID](#ii-example-request-invalid-faculty-id-1)
+        * [EMPTY-DATA](#iii-example-request-empty-data-4)
+* [Chat](#chat)
+    1. [ADD CHAT](#1-add-chat)
+        * [Valid User-ID](#i-example-request-valid-user-id)
+    1. [GET CHATS](#2-get-chats)
+        * [GET CHATS](#i-example-request-get-chats)
+* [Posts](#posts)
+    1. [ADD POSTS](#1-add-posts)
+        * [ADD POSTS](#i-example-request-add-posts)
+    1. [GET POSTS](#2-get-posts)
+        * [GET POSTS](#i-example-request-get-posts)
+    1. [GET POSTS BY USER ID](#3-get-posts-by-user-id)
+        * [GET POSTS BY USER ID](#i-example-request-get-posts-by-user-id)
+
+--------
+
+
+
+## User-API
+
+User-CRUD API's
+
+
+
+### 1. GET USERS LIST
+
+
+This API fetches the list of all registered students from the database
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: localhost:8080/api/v1/user
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: GET USERS LIST
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: GET USERS LIST
+```js
+{
+    "data": [
+        {
+            "idStudent": 1,
+            "firstname": "Sai Sachin",
+            "lastname": "Kovuru",
+            "department": 111,
+            "password": "",
+            "email": "kovuru.saisachin@ufl.edu",
+            "gender": "male",
+            "course": "SE, DBSI, HCI Practical",
+            "url": "https://www.linkedin.com/in/saisachinkovuru/",
+            "nationality": "India",
+            "profile": "Cloud",
+            "specialization": "Backend",
+            "status": "active",
+            "deptName": ""
+        },
+        {
+            "idStudent": 2,
+            "firstname": "Prashant",
+            "lastname": "Kapri",
+            "department": 111,
+            "password": "",
+            "email": "kapri.prashant@ufl.edu",
+            "gender": "male",
+            "course": "SE, DBSI, HCI Practical",
+            "url": "https://www.linkedin.com/in/prashant-kapri-2b8047122/",
+            "nationality": "India",
+            "profile": "Cloud",
+            "specialization": "Backend",
+            "status": "active",
+            "deptName": ""
+        },
+        {
+            "idStudent": 3,
+            "firstname": "Maitreyi",
+            "lastname": "Srinivasan",
+            "department": 111,
+            "password": "",
+            "email": "maitreyi.srinivas@ufl.edu",
+            "gender": "female",
+            "course": "SE, HCI Research",
+            "url": "https://www.linkedin.com/in/ms100/",
+            "nationality": "India",
+            "profile": "UX-Designer",
+            "specialization": "UX_Designing",
+            "status": "active",
+            "deptName": ""
+        },
+        {
+            "idStudent": 4,
+            "firstname": "Noopur",
+            "lastname": "Thanvi",
+            "department": 111,
+            "password": "",
+            "email": "thanvi.noopur@ufl.edu",
+            "gender": "female",
+            "course": "SE, HCI Practical",
+            "url": "https://www.linkedin.com/in/noopurthanvi0208/",
+            "nationality": "India",
+            "profile": "Frontend",
+            "specialization": "Frontend",
+            "status": "active",
+            "deptName": ""
+        },
+        {
+            "idStudent": 5,
+            "firstname": "Anirudh",
+            "lastname": "Srinivasan",
+            "department": 113,
+            "password": "",
+            "email": "anirudh.srinivas@ufl.edu",
+            "gender": "male",
+            "course": "Fundamental of Machine-Learning",
+            "url": "https://www.linkedin.com/in/anirudh-srinivasan-46149119a/",
+            "nationality": "India",
+            "profile": "Machine Learning Engineer",
+            "specialization": "ML domain",
+            "status": "incoming",
+            "deptName": ""
+        },
+        {
+            "idStudent": 6,
+            "firstname": "Dhrupad",
+            "lastname": "Thanvi",
+            "department": 112,
+            "password": "",
+            "email": "thanvi.dhrupad@ufl.edu",
+            "gender": "male",
+            "course": "Occupational Safety Engineering",
+            "url": "https://www.linkedin.com/in/noopurthanvi0208/",
+            "nationality": "India",
+            "profile": "Safety Engineering",
+            "specialization": "Safety Engineer",
+            "status": "incoming",
+            "deptName": ""
+        }
+    ]
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+### 2. GET USERS WITH DEPT NAME
+
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: localhost:8080/api/v1/users
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: GET USERS WITH DEPT NAME
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: GET USERS WITH DEPT NAME
+```js
+{
+    "data": [
+        {
+            "idStudent": 1,
+            "firstname": "Sai Sachin",
+            "lastname": "Kovuru",
+            "department": 111,
+            "password": "",
+            "email": "kovuru.saisachin@ufl.edu",
+            "gender": "male",
+            "course": "SE, DBSI, HCI Practical",
+            "url": "https://www.linkedin.com/in/saisachinkovuru/",
+            "nationality": "India",
+            "profile": "Cloud",
+            "specialization": "Backend",
+            "status": "active",
+            "deptName": "CSE"
+        },
+        {
+            "idStudent": 2,
+            "firstname": "Prashant",
+            "lastname": "Kapri",
+            "department": 111,
+            "password": "",
+            "email": "kapri.prashant@ufl.edu",
+            "gender": "male",
+            "course": "SE, DBSI, HCI Practical",
+            "url": "https://www.linkedin.com/in/prashant-kapri-2b8047122/",
+            "nationality": "India",
+            "profile": "Cloud",
+            "specialization": "Backend",
+            "status": "active",
+            "deptName": "CSE"
+        },
+        {
+            "idStudent": 3,
+            "firstname": "Maitreyi",
+            "lastname": "Srinivasan",
+            "department": 111,
+            "password": "",
+            "email": "maitreyi.srinivas@ufl.edu",
+            "gender": "female",
+            "course": "SE, HCI Research",
+            "url": "https://www.linkedin.com/in/ms100/",
+            "nationality": "India",
+            "profile": "UX-Designer",
+            "specialization": "UX_Designing",
+            "status": "active",
+            "deptName": "CSE"
+        },
+        {
+            "idStudent": 4,
+            "firstname": "Noopur",
+            "lastname": "Thanvi",
+            "department": 111,
+            "password": "",
+            "email": "thanvi.noopur@ufl.edu",
+            "gender": "female",
+            "course": "SE, HCI Practical",
+            "url": "https://www.linkedin.com/in/noopurthanvi0208/",
+            "nationality": "India",
+            "profile": "Frontend",
+            "specialization": "Frontend",
+            "status": "active",
+            "deptName": "CSE"
+        },
+        {
+            "idStudent": 5,
+            "firstname": "Anirudh",
+            "lastname": "Srinivasan",
+            "department": 113,
+            "password": "",
+            "email": "anirudh.srinivas@ufl.edu",
+            "gender": "male",
+            "course": "Fundamental of Machine-Learning",
+            "url": "https://www.linkedin.com/in/anirudh-srinivasan-46149119a/",
+            "nationality": "India",
+            "profile": "Machine Learning Engineer",
+            "specialization": "ML domain",
+            "status": "incoming",
+            "deptName": "Electrical Engineering"
+        },
+        {
+            "idStudent": 6,
+            "firstname": "Dhrupad",
+            "lastname": "Thanvi",
+            "department": 112,
+            "password": "",
+            "email": "thanvi.dhrupad@ufl.edu",
+            "gender": "male",
+            "course": "Occupational Safety Engineering",
+            "url": "https://www.linkedin.com/in/noopurthanvi0208/",
+            "nationality": "India",
+            "profile": "Safety Engineering",
+            "specialization": "Safety Engineer",
+            "status": "incoming",
+            "deptName": "Industrial and Systems Engineering"
+        }
+    ]
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+### 3. GET USERS BY EMAIL
+
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: localhost:8080/api/v1/mail/kovuru.saisachin@ufl.edu
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Valid Email
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: Valid Email
+```js
+{
+    "data": {
+        "idStudent": 1,
+        "firstname": "Sai Sachin",
+        "lastname": "Kovuru",
+        "department": 0,
+        "password": "",
+        "email": "",
+        "gender": "",
+        "course": "",
+        "url": "",
+        "nationality": "",
+        "profile": "",
+        "specialization": "",
+        "status": "",
+        "deptName": ""
+    }
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Invalid Email
+
+
+
+***Body: None***
+
+
+
+#### II. Example Response: Invalid Email
+```js
+{
+    "error": "Could not find this student Email ID in our records"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 4. GET USER BY ID
+
+
+This API fetches a particular student's information based on the id provided in the API
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: localhost:8080/api/v1/user/1
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Valid-Student-ID
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: Valid-Student-ID
+```js
+{
+    "data": {
+        "idStudent": 1,
+        "firstname": "Sai Sachin",
+        "lastname": "Kovuru",
+        "department": 111,
+        "password": "$2a$10$7aaYBWMQzf2JAonUVnHQdeLZXDRYmOleuTst/dtmNJHO2oyon8Qr2",
+        "email": "kovuru.saisachin@ufl.edu",
+        "gender": "male",
+        "course": "SE, DBSI, HCI Practical",
+        "url": "https://www.linkedin.com/in/saisachinkovuru/",
+        "nationality": "India",
+        "profile": "Cloud",
+        "specialization": "Backend",
+        "status": "active",
+        "deptName": ""
+    }
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Invalid-Student-ID
+
+
+
+***Body: None***
+
+
+
+#### II. Example Response: Invalid-Student-ID
+```js
+{
+    "error": "Could not find this student ID in our records"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 5. REGISTER (ADD USERS)
+
+
+This API is used to insert student's information into the database after registration(sign-up) using the front-end page.
+
+
+***Endpoint:***
+
+```bash
+Method: POST
+Type: RAW
+URL: localhost:8080/api/v1/register/
+```
+
+
+
+***Body:***
+
+```js        
+{
+            "idStudent": 1,
+            "firstname": "SaiSachin",
+            "lastname": "Kovuru",
+            "department": 111,
+            "password": "sachin",
+            "email": "kovuru.saisachin@ufl.edu",
+            "gender": "male",
+            "course": "SE, DBSI, HCI Practical",
+            "url": "https://www.linkedin.com/in/saisachinkovuru/",
+            "nationality": "India",
+            "profile": "Cloud",
+            "specialization": "Backend",
+            "status": "active"
+}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Unique-Mail-ID
+
+
+
+***Body:***
+
+```js        
+{
+            "idStudent": 1,
+            "firstname": "Sai Sachin",
+            "lastname": "Kovuru",
+            "department": 111,
+            "password": "sachin",
+            "email": "kovuru.saisachin@ufl.edu",
+            "gender": "male",
+            "course": "SE, DBSI, HCI Practical",
+            "url": "https://www.linkedin.com/in/saisachinkovuru/",
+            "nationality": "India",
+            "profile": "Cloud",
+            "specialization": "Backend",
+            "status": "active"
+}
+```
+
+
+
+#### I. Example Response: Unique-Mail-ID
+```js
+{
+    "message": "Success"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: EMPTY-DATA
+
+
+
+#### II. Example Response: EMPTY-DATA
+```js
+{
+    "error": "EOF"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+#### III. Example Request: Existing-Email
+
+
+
+***Body:***
+
+```js        
+{
+            "idStudent": 1,
+            "firstname": "Sai Sachin",
+            "lastname": "Kovuru",
+            "department": 111,
+            "password": "sachin",
+            "email": "kovuru.saisachin@ufl.edu",
+            "gender": "male",
+            "course": "SE, DBSI, HCI Practical",
+            "url": "https://www.linkedin.com/in/saisachinkovuru/",
+            "nationality": "India",
+            "profile": "Cloud",
+            "specialization": "Backend",
+            "status": "active"
+}
+```
+
+
+
+#### III. Example Response: Existing-Email
+```js
+{
+    "error": "Student already exists with the same email"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 6. Update User
+
+
+This API is used to Update student's information into the database using the front-end page.
+
+
+***Endpoint:***
+
+```bash
+Method: PUT
+Type: RAW
+URL: localhost:8080/api/v1/user/7
+```
+
+
+
+***Body:***
+
+```js        
+{
+            "firstname": "Sai Srujan",
+            "lastname": "Kovuru",
+            "department": 1,
+            "password": "something",
+            "email": "kovuru.saisrujan@ufl.edu",
+            "gender": "M",
+            "course": "SE",
+            "url": "https://saisrujan.netlify.app",
+            "nationality": "Indian",
+            "profile": "Back-end Developer",
+            "specialization": "Cloud-Native",
+            "status": "alumni"
+}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Unique-Mail-ID
+
+
+
+***Body:***
+
+```js        
+{
+            "firstname": "Sai Srujan",
+            "lastname": "Kovuru",
+            "department": 1,
+            "password": "something",
+            "email": "kovuru.saisrujan@ufl.edu",
+            "gender": "M",
+            "course": "SE",
+            "url": "https://saisrujan.netlify.app",
+            "nationality": "Indian",
+            "profile": "Back-end Developer",
+            "specialization": "Cloud-Native",
+            "status": "alumni"
+}
+```
+
+
+
+#### I. Example Response: Unique-Mail-ID
+```js
+{
+    "message": "Success"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Existing-Email
+
+
+
+***Body:***
+
+```js        
+{
+            "firstname": "Sai Srujan",
+            "lastname": "Kovuru",
+            "department": 1,
+            "password": "whatever",
+            "email": "kovuru.saisachin@ufl.edu",
+            "gender": "M",
+            "course": "SE",
+            "url": "https://saisrujan.netlify.app",
+            "nationality": "Indian",
+            "profile": "Back-end Developer",
+            "specialization": "Cloud-Native",
+            "status": "alumni"
+}
+```
+
+
+
+#### II. Example Response: Existing-Email
+```js
+{
+    "error": "Email can not be Updated since student with another ID has the same mail ID"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+#### III. Example Request: Invalid-Student-ID
+
+
+
+***Body:***
+
+```js        
+{
+            "firstname": "Sai Srujan",
+            "lastname": "Kovuru",
+            "department": 1,
+            "password": "something",
+            "email": "kovuru.saisrujan@ufl.edu",
+            "gender": "M",
+            "course": "SE",
+            "url": "https://saisrujan.netlify.app",
+            "nationality": "Indian",
+            "profile": "Back-end Developer",
+            "specialization": "Cloud-Native",
+            "status": "alumni"
+}
+```
+
+
+
+#### III. Example Response: Invalid-Student-ID
+```js
+{
+    "error": "Could not find this student ID in our records to Update"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+#### IV. Example Request: Empty-Data
+
+
+
+#### IV. Example Response: Empty-Data
+```js
+{
+    "error": "EOF"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 7. Delete user
+
+
+This API is used to delete student's information from the database using the front-end page.
+
+
+***Endpoint:***
+
+```bash
+Method: DELETE
+Type: 
+URL: localhost:8080/api/v1/user/7
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Valid-Student-ID
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: Valid-Student-ID
+```js
+{
+    "message": "Success"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Invalid-Student-ID
+
+
+
+***Body: None***
+
+
+
+#### II. Example Response: Invalid-Student-ID
+```js
+{
+    "error": "Could not find this student ID in our records to Delete"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 8. Login
+
+
+
+***Endpoint:***
+
+```bash
+Method: POST
+Type: RAW
+URL: localhost:8080/api/v1/login
+```
+
+
+
+***Body:***
+
+```js        
+{
+    "Email": "kovuru.saisachin@ufl.edu",
+    "Password": "qwertyu"
+}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Valid-Credentials
+
+
+
+***Body:***
+
+```js        
+{
+    "Email": "kovuru.saisachin@ufl.edu",
+    "Password": "sachin"
+}
+```
+
+
+
+#### I. Example Response: Valid-Credentials
+```js
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJFbWFpbCI6ImtvdnVydS5zYWlzYWNoaW5AdWZsLmVkdSIsImV4cCI6MTY1MDE1MjYzMCwiaXNzIjoiQXV0aFNlcnZpY2UifQ.z-pxSHdVJ-NQwvDClQzJUs8IPzSq58vYtBVWvEwn4IY"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Invalid-Credentials
+
+
+
+***Body:***
+
+```js        
+{
+    "Email": "kovuru.saisachin@ufl.edu",
+    "Password": "qwerty"
+}
+```
+
+
+
+#### II. Example Response: Invalid-Credentials
+```js
+{
+    "msg": "Invalid User credentials!! Please verify the entered Email/Password"
+}
+```
+
+
+***Status Code:*** 401
+
+<br>
