@@ -1,4 +1,4 @@
-Welcome to the AllyGator wiki.
+Welcome to the AllyGator wiki. This project was done as a part of CEN5035- Software Engineering class, Spring 2022.
 
 # Table of Contents
 1. [Home](https://github.com/kovurusaisachin/AllyGator/wiki)
