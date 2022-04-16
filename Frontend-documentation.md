@@ -1,5 +1,4 @@
 ## Registration Page
-### **Register a new user**
 
 The Registration page allows a user to register to check-in and use the portal for their queries regarding courses and careers.
 Required fields for registration are:
@@ -20,9 +19,8 @@ Required fields for registration are:
 ***
 
 ## Login Page
-### **Login**
 
-Users can log into the portal using their credentials i.e Username and Password that were set during registration. Users are redirected to Home Page after Login. Login creates a session for a particular User. If the user fails to input correct details he/she will be prompted with an alert message. When the user successfully logs in to the system he/she can see the Dashboard Page of Allygators.
+Users can log into the portal using their credentials i.e Username and Password that were set during registration. Users are redirected to Home Page after Login. Login creates a session for a particular User. If the user fails to input correct details he/she will be prompted with an alert message. When the user successfully logs in to the system he/she can see the Dashboard Page of Allygators 🐊 .
 
 ![Login](gif link)
 
@@ -30,7 +28,6 @@ Users can log into the portal using their credentials i.e Username and Password 
 ***
 
 ## Dashboard Page
-### **Overview of the Page**
 The Dashboard Page is like an Overview Page of the User's Account.
 At the very start, we see 4 cards namely: Connections, Post, Activities & Course List.
 As we scroll down further...
@@ -56,7 +53,7 @@ The Top Section of the forum page has filter buttons that help filter the post b
 2. Top Post &
 3. Trending/Hot Post
 
-The steps to be followed to post your query on the Allygator Forum page are as follows:
+The steps to be followed to post your query on the Allygator 🐊  Forum page are as follows:
 1. Click on the "New" Button
 2. Select a Category for your Question
 3. Put up an eye-catching title to your question
@@ -71,7 +68,7 @@ In the rightmost corner of the forum page we have a Must Read section which show
 ***
 
 ## Connections Page
-Just like on Facebook where we can have a count and access to our friend's list here in Allygator portal also we can keep a track of all our connections.
+Just like on Facebook where we can have a count and access to our friend's list here in Allygator 🐊  portal also we can keep a track of all our connections.
 
 Here, we can search a user based on his/her name, email, and specialization.
 
@@ -104,7 +101,7 @@ A search filter has been provided for easy retrieval of information.
 
 Ever wondered how easy it would be if the details we get at the Information Desk in a form of Hard Paper Brochure is accessible online?
 
-This is what team allygator has done. We went ahead an extra step, collected all details necessary for students to know from the Student Help Desk, and posted the information in a well-categorized form at the Information Center Page.
+This is what team allygator 🐊  has done. We went ahead an extra step, collected all details necessary for students to know from the Student Help Desk, and posted the information in a well-categorized form at the Information Center Page.
 
 This Page is divided into 7 Informative Cards Namely:
 1. Cell Phones
