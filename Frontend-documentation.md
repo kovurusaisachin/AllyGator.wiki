@@ -98,6 +98,30 @@ User can make their own Chat Group over the chat page for any group discussions 
 A search filter has been provided for easy retrieval of information.
 
 
+***
+
+# Information Page
+
+Ever wondered how easy it would be if the details we get at the Information Desk in a form of Hard Paper Brochure is accessible online?
+
+This is what team allygator has done. We went ahead an extra step, collected all details necessary for students to know from the Student Help Desk, and posted the information in a well-categorized form at the Information Center Page.
+
+This Page is divided into 7 Informative Cards Namely:
+1. Cell Phones
+2. Electricity
+3. Emergency Rooms
+4. Ethnic Food store
+5. Off-Campus Safety
+6. Temporary Housing and,
+7. UF Mobile Outreach Clinic
+
+Each card is expandable to much more inner details to help resolve any query a student might have in regards to the above mentioned services.
+
+
+
+
+
+
 
 
 
