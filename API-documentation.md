@@ -1397,3 +1397,417 @@ URL: localhost:8080/api/v1/department/117
 <br>
 
 
+## Course-API
+
+Course-API's
+
+
+
+### 1. GET COURSE LIST
+
+
+This API fetches the list of all courses from the database
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: localhost:8080/api/v1/course
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: GET COURSE LIST
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: GET COURSE LIST
+```js
+{
+    "data": [
+        {
+            "idCourse": 1000,
+            "coursename": "SE",
+            "idDepartment": 111,
+            "idFaculty": 20,
+            "facultyname": "Alin Dobra",
+            "deptName": "CSE"
+        },
+        {
+            "idCourse": 1001,
+            "coursename": "HCI Research",
+            "idDepartment": 111,
+            "idFaculty": 21,
+            "facultyname": "Sharon Chu",
+            "deptName": "CSE"
+        },
+        {
+            "idCourse": 1002,
+            "coursename": "DBSI",
+            "idDepartment": 111,
+            "idFaculty": 20,
+            "facultyname": "Alin Dobra",
+            "deptName": "CSE"
+        },
+        {
+            "idCourse": 1003,
+            "coursename": "HCI Practical",
+            "idDepartment": 111,
+            "idFaculty": 22,
+            "facultyname": "Pedro Guillermo Feijóo-García",
+            "deptName": "CSE"
+        },
+        {
+            "idCourse": 1004,
+            "coursename": "Occupational Safety Engineering",
+            "idDepartment": 112,
+            "idFaculty": 23,
+            "facultyname": "Boyi Hu",
+            "deptName": "Industrial and Systems Engineering"
+        },
+        {
+            "idCourse": 1005,
+            "coursename": "Fundamental of Machine-Learning",
+            "idDepartment": 113,
+            "idFaculty": 24,
+            "facultyname": "Catia Silva",
+            "deptName": "Electrical Engineering"
+        },
+        {
+            "idCourse": 1006,
+            "coursename": "Introduction to Python",
+            "idDepartment": 114,
+            "idFaculty": 25,
+            "facultyname": "Kutsal Dogan",
+            "deptName": "Info Systems and Operation Management"
+        },
+        {
+            "idCourse": 1007,
+            "coursename": "Data Measurement and Analysis",
+            "idDepartment": 115,
+            "idFaculty": 26,
+            "facultyname": "Mark Shaplak",
+            "deptName": "Mechanical/Aerospace Engineering"
+        }
+    ]
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+### 2. GET COURSE BY ID
+
+
+This API fetches a particular course's information based on the id provided in the API.
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: localhost:8080/api/v1/course/1000
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Valid-Course-ID
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: Valid-Course-ID
+```js
+{
+    "data": {
+        "idCourse": 1000,
+        "coursename": "SE",
+        "idDepartment": 111,
+        "idFaculty": 20,
+        "facultyname": "Alin Dobra",
+        "deptName": "CSE"
+    }
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Invalid-Course-ID
+
+
+
+***Body: None***
+
+
+
+#### II. Example Response: Invalid-Course-ID
+```js
+{
+    "error": "Could not find this Course ID in our records"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 3. ADD Course
+
+
+This API is used to Add Course's information into the database.
+
+
+***Endpoint:***
+
+```bash
+Method: POST
+Type: RAW
+URL: localhost:8080/api/v1/addCourse
+```
+
+
+
+***Body:***
+
+```js        
+{
+    "coursename": "OperatingSystems",
+    "idDepartment": 111,
+    "idFaculty": 20,
+    "facultyname": "AlinDobra",
+    "deptName": "CSE"
+}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Unique-Course-ID
+
+
+
+***Body:***
+
+```js        
+{
+    "coursename": "OperatingSystems",
+    "idDepartment": 111,
+    "idFaculty": 20,
+    "facultyname": "AlinDobra",
+    "deptName": "CSE"
+}
+```
+
+
+
+#### I. Example Response: Unique-Course-ID
+```js
+{
+    "message": "Success"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Existing-Course-ID
+
+
+
+***Body:***
+
+```js        
+{
+    "idCourse": 1000,
+    "coursename": "SE",
+    "idDepartment": 111,
+    "idFaculty": 20,
+    "facultyname": "AlinDobra",
+    "deptName": "CSE"
+}
+```
+
+
+
+#### II. Example Response: Existing-Course-ID
+```js
+{
+    "error": "Course already exists with the same course ID"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+#### III. Example Request: EMPTY-DATA
+
+
+
+#### III. Example Response: EMPTY-DATA
+```js
+{
+    "error": "EOF"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 4. UPDATE COURSE
+
+
+This API is used to Update Course's information into the database.
+
+
+***Endpoint:***
+
+```bash
+Method: PUT
+Type: RAW
+URL: localhost:8080/api/v1/course/5001
+```
+
+
+
+***Body:***
+
+```js        
+{
+    "coursename": "Operating-Systems",
+    "idDepartment": 111,
+    "idFaculty": 20,
+    "facultyname": "AlinDobra",
+    "deptName": "CSE"
+}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Valid-Course-ID
+
+
+
+***Body:***
+
+```js        
+{
+    "coursename": "Operating-Systems",
+    "idDepartment": 111,
+    "idFaculty": 20,
+    "facultyname": "AlinDobra",
+    "deptName": "CSE"
+}
+```
+
+
+
+#### I. Example Response: Valid-Course-ID
+```js
+{
+    "message": "Success"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Invalid-Course-ID
+
+
+
+***Body:***
+
+```js        
+{
+    "coursename": "OperatingSystems",
+    "idDepartment": 111,
+    "idFaculty": 20,
+    "facultyname": "AlinDobra",
+    "deptName": "CSE"
+}
+```
+
+
+
+#### II. Example Response: Invalid-Course-ID
+```js
+{
+    "error": "Could not find this Course ID in our records to Update"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+#### III. Example Request: EMPTY-DATA
+
+
+
+#### III. Example Response: EMPTY-DATA
+```js
+{
+    "error": "EOF"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+
