@@ -1,10 +1,6 @@
 # Frontend build and deployment 
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-## Getting Started
-
-### Frontend Development <br />
-
 <b>Note:</b> To install frontend follow the below steps (only first time):<br/> 
 ```
 1. change directory to frontend
