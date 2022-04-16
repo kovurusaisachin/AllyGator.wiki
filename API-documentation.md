@@ -1808,6 +1808,401 @@ URL: localhost:8080/api/v1/course/5001
 
 <br>
 
+## Faculty-API
+
+Faculty-API's
+
+
+
+### 1. GET FACULTY LIST
+
+
+This API fetches the list of all faculties from the database
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: localhost:8080/api/v1/faculty
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: GET FACULTY LIST
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: GET FACULTY LIST
+```js
+{
+    "data": [
+        {
+            "idFaculty": 20,
+            "facultyname": "Alin Dobra",
+            "idDepartment": 111,
+            "info": "https://www.ratemyprofessors.com/ShowRatings.jsp?tid=535689",
+            "deptName": "CSE"
+        },
+        {
+            "idFaculty": 21,
+            "facultyname": "Sharon Chu",
+            "idDepartment": 111,
+            "info": "https://www.ratemyprofessors.com/ShowRatings.jsp?tid=2522904",
+            "deptName": "CSE"
+        },
+        {
+            "idFaculty": 22,
+            "facultyname": "Pedro Guillermo Feijóo-García",
+            "idDepartment": 111,
+            "info": "https://www.pfeijoo.com/",
+            "deptName": "CSE"
+        },
+        {
+            "idFaculty": 23,
+            "facultyname": "Boyi Hu",
+            "idDepartment": 112,
+            "info": "https://www.ratemyprofessors.com/ShowRatings.jsp?tid=2481816",
+            "deptName": "Industrial and Systems Engineering"
+        },
+        {
+            "idFaculty": 24,
+            "facultyname": "Catia Silva",
+            "idDepartment": 113,
+            "info": "https://www.ratemyprofessors.com/ShowRatings.jsp?tid=2565118",
+            "deptName": "Electrical Engineering"
+        },
+        {
+            "idFaculty": 25,
+            "facultyname": "Kutsal Dogan",
+            "idDepartment": 114,
+            "info": "https://www.ratemyprofessors.com/ShowRatings.jsp?tid=2704225",
+            "deptName": "Info Systems and Operation Management"
+        },
+        {
+            "idFaculty": 26,
+            "facultyname": "Mark Shaplak",
+            "idDepartment": 115,
+            "info": "https://www.ratemyprofessors.com/ShowRatings.jsp?tid=352844",
+            "deptName": "Mechanical/Aerospace Engineering"
+        }
+    ]
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+### 2. GET FACULTY BY ID
+
+
+This API fetches a particular faculty's information based on the id provided in the API.
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: localhost:8080/api/v1/faculty/20
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: GET FACULTY BY ID
+
+
+
+***Body: None***
+
+
+
+#### I. Example Response: GET FACULTY BY ID
+```js
+{
+    "data": {
+        "idFaculty": 20,
+        "facultyname": "Alin Dobra",
+        "idDepartment": 111,
+        "info": "https://www.ratemyprofessors.com/ShowRatings.jsp?tid=535689",
+        "deptName": "CSE"
+    }
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Invalid-Faculty-ID
+
+
+
+***Body: None***
+
+
+
+#### II. Example Response: Invalid-Faculty-ID
+```js
+{
+    "error": "Could not find this Faculty ID in our records"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 3. ADD FACULTY
+
+
+This API is used to Add Faculty's information into the database.
+
+
+***Endpoint:***
+
+```bash
+Method: POST
+Type: RAW
+URL: localhost:8080/api/v1/addFaculty
+```
+
+
+
+***Body:***
+
+```js        
+{
+    "facultyname": "Sridhar Kovuru",
+    "idDepartment": 111,
+    "info": "Has 20 years of experience in the Computer Science research domain",
+    "deptName": "CSE"
+}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Unique-Faculty-ID
+
+
+
+***Body:***
+
+```js        
+{
+    "facultyname": "Sridhar Kovuru",
+    "idDepartment": 111,
+    "info": "Has 20 years of experience in the Computer Science research domain",
+    "deptName": "CSE"
+}
+```
+
+
+
+#### I. Example Response: Unique-Faculty-ID
+```js
+{
+    "message": "Success"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Existing-Faculty-ID
+
+
+
+***Body:***
+
+```js        
+{
+    "idFaculty": 20,
+    "facultyname": "AlinDobra",
+    "idDepartment": 111,
+    "info": "Has 20 years of experience in the Computer Science research domain",
+    "deptName": "CSE"
+}
+```
+
+
+
+#### II. Example Response: Existing-Faculty-ID
+```js
+{
+    "error": "faculty already exists with the same faculty ID"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+#### III. Example Request: Empty-Data-ID
+
+
+
+#### III. Example Response: Empty-Data-ID
+```js
+{
+    "error": "EOF"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+### 4. UPDATE FACULTY
+
+
+This API is used to Update Faculty's information into the database.
+
+
+***Endpoint:***
+
+```bash
+Method: PUT
+Type: RAW
+URL: localhost:8080/api/v1/faculty/26
+```
+
+
+
+***Body:***
+
+```js        
+{
+    "idFaculty": 26,
+    "facultyname": "Sridhar Kovuru",
+    "idDepartment": 111,
+    "info": "Has 30 years of experience in the Computer Science research domain",
+    "deptName": "CSE"
+}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+#### I. Example Request: Valid-Faculty-ID
+
+
+
+***Body:***
+
+```js        
+{
+    "idFaculty": 26,
+    "facultyname": "Sridhar Kovuru",
+    "idDepartment": 111,
+    "info": "Has 30 years of experience in the Computer Science research domain",
+    "deptName": "CSE"
+}
+```
+
+
+
+#### I. Example Response: Valid-Faculty-ID
+```js
+{
+    "message": "Success"
+}
+```
+
+
+***Status Code:*** 200
+
+<br>
+
+
+
+#### II. Example Request: Invalid-Faculty-ID
+
+
+
+***Body:***
+
+```js        
+{
+    "idFaculty": 26,
+    "facultyname": "Sridhar Kovuru",
+    "idDepartment": 111,
+    "info": "Has 30 years of experience in the Computer Science research domain",
+    "deptName": "CSE"
+}
+```
+
+
+
+#### II. Example Response: Invalid-Faculty-ID
+```js
+{
+    "error": "Could not find this faculty ID in our records to Update"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
+
+
+
+#### III. Example Request: EMPTY-DATA
+
+
+
+***Body: None***
+
+
+
+#### III. Example Response: EMPTY-DATA
+```js
+{
+    "error": "EOF"
+}
+```
+
+
+***Status Code:*** 400
+
+<br>
 
 
 
