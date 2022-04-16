@@ -81,6 +81,23 @@ For the ease of user usability we have incorporated a special "Filter Section" t
 
 Adding a bonus to this page we have tried putting up "LinkedIn Profiles" of users for easy networking and socializing of Gators for a better community.
 
+***
+
+# Chat Page
+
+When a user has been added as a connection his/her profile will be visible in the chats page.
+
+Here, a user just like WhatsApp can click on any user amongst the list and chat with him/her on a separate interface that opens up at the right-hand side. 
+
+For sending a message user just needs to type his/her query and press enter for sending the message.
+
+A like button has been added as an extra gesture for easy understanding of the context of the text.
+
+User can make their own Chat Group over the chat page for any group discussions over chats.
+
+A search filter has been provided for easy retrieval of information.
+
+
 
 
 
