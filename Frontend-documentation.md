@@ -68,6 +68,21 @@ To access any query faster we have also provided the search filter option to use
 In the rightmost corner of the forum page we have a Must Read section which shows the queries/questions/doubts that is commonly asked or most famous amongst all the users.
 
 
+***
+
+# Connections Page
+Just like on Facebook where we can have a count and access to our friend's list here in Allygator portal also we can keep a track of all our connections.
+
+Here, we can search a user based on his/her name, email, and specialization.
+
+A special feature "Connect" helps you add a particular user to your connection list. after successful adding of user, we can enable chats with that user. For details about the Chat section please visit the below section.
+
+For the ease of user usability we have incorporated a special "Filter Section" this allows a person to filter all profiles in the connection page based upon Nationality, Department, Domain, and Experience.
+
+Adding a bonus to this page we have tried putting up "LinkedIn Profiles" of users for easy networking and socializing of Gators for a better community.
+
+
+
 
 
 
