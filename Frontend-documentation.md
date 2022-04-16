@@ -112,7 +112,32 @@ This Page is divided into 7 Informative Cards Namely:
 ### 6. Temporary Housing and,
 ### 7. UF Mobile Outreach Clinic
 
-Each card is expandable to much more inner details to help resolve any query a student might have in regards to the above mentioned services.
+Each card is expandable to much more inner details to help resolve any query a student might have in regards to the above-mentioned services.
+
+
+***
+
+## Profile Page
+A profile page is mandatory for every application where it involves heavy usage of user interaction in your portal.
+
+The profile page helps a user update his/her information accordingly.
+
+Any updates made in the profile section are visible to the public which helps in better networking.
+
+Profile Page asks a user to check and update information such as:
+1. Name
+2. Email Address
+3. Department
+4. Courses
+5. Status
+6. Major
+7. Specialization
+8. Nationality 
+9. Gender
+
+
+
+
 
 
 
