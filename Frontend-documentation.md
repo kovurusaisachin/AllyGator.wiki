@@ -49,7 +49,7 @@ We see Connection's List, Course List & Faculty List.
 ![Faculty List](gif link)
 
 ***
-# Forum Page
+## Forum Page
 Just Like Quora, we have tried designing a section where any gator irrespective of their study status can post about their queries publicly and get answers from other peers.
 The Top Section of the forum page has filter buttons that help filter the post based on:
 1. New Post
@@ -70,7 +70,7 @@ In the rightmost corner of the forum page we have a Must Read section which show
 
 ***
 
-# Connections Page
+## Connections Page
 Just like on Facebook where we can have a count and access to our friend's list here in Allygator portal also we can keep a track of all our connections.
 
 Here, we can search a user based on his/her name, email, and specialization.
@@ -83,7 +83,7 @@ Adding a bonus to this page we have tried putting up "LinkedIn Profiles" of user
 
 ***
 
-# Chat Page
+## Chat Page
 
 When a user has been added as a connection his/her profile will be visible in the chats page.
 
@@ -100,7 +100,7 @@ A search filter has been provided for easy retrieval of information.
 
 ***
 
-# Information Page
+## Information Page
 
 Ever wondered how easy it would be if the details we get at the Information Desk in a form of Hard Paper Brochure is accessible online?
 
