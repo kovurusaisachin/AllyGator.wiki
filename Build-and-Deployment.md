@@ -1,4 +1,5 @@
-# Frontend build and deployment 
+* **Frontend Build and Run**
+
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 <b>Note:</b> To install frontend follow the below steps (only first time):<br/> 
@@ -17,7 +18,7 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 ```
 
 
-# Backend build and deployment
+* **Backend build and Run**
 
 Make sure you have deployed Go package before you start.
 1. Change the directory using the following command
