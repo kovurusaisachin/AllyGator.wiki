@@ -36,15 +36,17 @@ We see Connection's List, Course List & Faculty List.
 * Connection List:
 1. This list consists of names of Gators whom you are connected with and it shows their other details like specialization, courses are taken, nationality and LinkedIn profile, etc.
 2. You can filter the names based upon courses, department, nationality, and status for faster retrieval of data.
-![Connection List](gif link)
+
 * Course List:
 1. This list contains details about the courses and a user can specifically see the Name along with the Professor teaching that course.
 2. Similar to the connection list this course list also has a search button to it.
-![Course List](gif link)
+
 * Faculty List:
 1. This list consists of names of Faculty and their Rate My Professor Profile Link which helps students understand the professor and his/her way of her teaching from peers' reviews.
 2. Search Feature enables faster data retrieval for any professor.
-![Faculty List](gif link)
+
+![ezgif com-gif-maker (3)](https://user-images.githubusercontent.com/44776908/163699750-770bbee0-7237-4d20-80dc-811dc2f9f0ef.gif)
+
 
 ***
 ## Forum Page
