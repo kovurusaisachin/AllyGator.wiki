@@ -14,6 +14,7 @@ Required fields for registration are:
 * Status(Study Status of the Student Eg. Incoming, Active, or Alumni)
 
 
+![ezgif com-gif-maker (2)](https://user-images.githubusercontent.com/44776908/163699694-536dc7cc-9076-4070-b218-13bb76fd3ddb.gif)
 
 
 ***
