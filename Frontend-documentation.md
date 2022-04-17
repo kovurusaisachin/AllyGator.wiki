@@ -145,6 +145,8 @@ Profile Page asks a user to check and update information such as:
 Once the user has completed his/her intended task at the Allygator 🐊  portal. He/She can log out of the application by clicking on the Logout option given at the bottom Left Side.
 
 After clicking on the logout button user will get a successful logout prompt and shall land again on the Login Page.
+![ezgif com-gif-maker (4)](https://user-images.githubusercontent.com/44776908/163699804-87ffc29a-9a3e-44fa-a302-312bbb65581f.gif)
+
 
 
 
