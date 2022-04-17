@@ -16,5 +16,6 @@ Allygators is a comprehensive yet useful idea of connecting the future gators wi
 * Check out reviews for professors and learn about a professor’s teaching style.
 * Ask questions and add comments.
 
-# Screenshots
+# Get started
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/44776908/163699230-6b311c56-091b-4f14-a264-89111c864f3d.gif)
 
