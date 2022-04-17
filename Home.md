@@ -10,6 +10,8 @@ Welcome to the AllyGator wiki. This project was done as a part of CEN5035- Softw
 # Introduction
 Allygators is a comprehensive yet useful idea of connecting the future gators with experienced gators hence the name "ALLY GATORS" This application encompasses multi-functional features just to achieve the sole purpose of this idea i.e. "Get Help & Provide Help" for students.
 
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/44776908/163699230-6b311c56-091b-4f14-a264-89111c864f3d.gif)
+
 # Features
 * Connect and network with fellow students.
 * Check out course information and meet with other people who have taken the same course.
@@ -17,5 +19,6 @@ Allygators is a comprehensive yet useful idea of connecting the future gators wi
 * Ask questions and add comments.
 
 # Get started
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/44776908/163699230-6b311c56-091b-4f14-a264-89111c864f3d.gif)
+```Download the repo and follow the build/run command```
+
 
