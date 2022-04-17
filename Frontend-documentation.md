@@ -14,7 +14,6 @@ Required fields for registration are:
 * Status(Study Status of the Student Eg. Incoming, Active, or Alumni)
 
 
-![Screen_Recording_2022-04-16_at_11_42_37_PM_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/44776908/163699655-2fdd186a-7a30-470e-8c16-42d411459c9c.gif)
 
 
 ***
