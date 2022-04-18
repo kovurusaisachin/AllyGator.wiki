@@ -97,6 +97,7 @@ User can make their own Chat Group over the chat page for any group discussions 
 
 A search filter has been provided for easy retrieval of information.
 
+![ezgif com-gif-maker (6)](https://user-images.githubusercontent.com/44776908/163762173-69b0b3c2-a07d-4976-bb08-13f92860912d.gif)
 
 ***
 
