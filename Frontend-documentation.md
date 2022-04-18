@@ -117,6 +117,7 @@ This Page is divided into 7 Informative Cards Namely:
 ### 7. UF Mobile Outreach Clinic
 
 Each card is expandable to much more inner details to help resolve any query a student might have in regards to the above-mentioned services.
+![ezgif com-gif-maker (7)](https://user-images.githubusercontent.com/44776908/163762983-3621fdce-a1a0-4290-8867-85e2c054792c.gif)
 
 
 ***
