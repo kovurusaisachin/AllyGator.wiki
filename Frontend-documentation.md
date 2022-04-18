@@ -138,6 +138,7 @@ Profile Page asks a user to check and update information such as:
 8. Nationality 
 9. Gender
 
+![ezgif com-gif-maker (5)](https://user-images.githubusercontent.com/44776908/163758867-1d246445-1f9e-4b64-9786-dfef40cf7639.gif)
 
 ***
 
