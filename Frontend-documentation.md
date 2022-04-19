@@ -67,6 +67,7 @@ To access any query faster we have also provided the search filter option to use
 
 In the rightmost corner of the forum page we have a Must Read section which shows the queries/questions/doubts that is commonly asked or most famous amongst all the users.
 
+![ezgif com-gif-maker (8)](https://user-images.githubusercontent.com/44776908/164034363-5418ea66-691e-47a2-aaee-1898bdebdd15.gif)
 
 ***
 
