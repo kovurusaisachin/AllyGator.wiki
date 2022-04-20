@@ -82,7 +82,8 @@ For the ease of user usability we have incorporated a special "Filter Section" t
 
 Adding a bonus to this page we have tried putting up "LinkedIn Profiles" of users for easy networking and socializing of Gators for a better community.
 
-![ezgif com-gif-maker (9)](https://user-images.githubusercontent.com/44776908/164043219-366cca65-29ea-45e4-a40d-23e570424ff7.gif)
+![ezgif com-gif-maker (10)](https://user-images.githubusercontent.com/44776908/164142687-279c7bc5-98e3-4ee0-948d-53ca514ffd5e.gif)
+
 
 ***
 
